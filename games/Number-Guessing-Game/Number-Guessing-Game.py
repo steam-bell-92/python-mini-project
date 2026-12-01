@@ -31,6 +31,13 @@ NOT_CLOSE_THRESHOLD = 20
 
 
 def main() -> None:
+    """Run the game within its supported input boundaries.
+
+    Difficulty choices are 1, 2, and 3 (with 2 as the default), and guesses
+    must be integers from MIN_NUMBER through MAX_NUMBER, inclusive. A guess
+    outside that range is rejected without using an attempt or entering the
+    guess history.
+    """
     print("🎯 Welcome to the Number Guessing Game!\n")
 
     while True:
